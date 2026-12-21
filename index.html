@@ -4195,9 +4195,9 @@
     <article class="cmd" id="debug-kubectl-node" data-key="c:debug-kubectl-node">
       <h3><a href="#debug-kubectl-node">Open a shell on a node</a></h3>
       <p class="desc">Starts a debug pod on the node with the node&#39;s filesystem mounted at /host; useful when SSH and SSM are not available.</p>
-      <p class="caution"><strong>Caution.</strong> The pod can read the node&#39;s whole filesystem under /host, including kubelet credentials. Use it only on nodes you may inspect, and delete the debug pod afterwards (kubectl get pods lists it as node-debugger-...).</p>
-      <pre class="code"><code><span class="w">kubectl</span> <span class="w">debug</span> <span class="w">node/<span class="ph" data-ph="node-name">&lt;node-name&gt;</span></span> <span class="w">-it</span> <span class="w">--image=busybox:1.36</span></code></pre>
-      <p class="note">Run chroot /host for the node&#39;s own tools.</p>
+      <p class="caution"><strong>Caution.</strong> The sysadmin profile runs the pod privileged with root access to the node, including its whole filesystem under /host and the kubelet credentials. Use it only on nodes you may inspect, and delete the debug pod afterwards (kubectl get pods lists it as node-debugger-...).</p>
+      <pre class="code"><code><span class="w">kubectl</span> <span class="w">debug</span> <span class="w">node/<span class="ph" data-ph="node-name">&lt;node-name&gt;</span></span> <span class="w">-it</span> <span class="w">--profile=sysadmin</span> <span class="w">--image=busybox:1.36</span></code></pre>
+      <p class="note">Run chroot /host for the node&#39;s own tools. chroot fails without --profile=sysadmin, because the default profile is not privileged.</p>
       
     <div class="actions">
       <button type="button" class="btn" data-act="copy">Copy<span class="visually-hidden">: Open a shell on a node</span></button>
