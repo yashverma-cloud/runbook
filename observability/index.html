@@ -5,7 +5,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Observability commands · Cloud runbook · Yash Verma</title>
-  <meta name="description" content="22 copy-ready Observability commands, each with what it does and a caution on the risky ones: check elasticsearch health, list elasticsearch indices, delete elasticsearch index and more." />
+  <meta name="description" content="23 copy-ready Observability commands, each with what it does and a caution on the risky ones: check elasticsearch health, list elasticsearch indices, delete elasticsearch index and more." />
   <link rel="canonical" href="https://runbook.yashverma.cloud/observability/" />
   <meta name="theme-color" content="#040c1f" />
   <meta name="color-scheme" content="dark" />
@@ -14,7 +14,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Yash Verma" />
   <meta property="og:title" content="Observability commands" />
-  <meta property="og:description" content="22 copy-ready Observability commands, each with what it does and a caution on the risky ones: check elasticsearch health, list elasticsearch indices, delete elasticsearch index and more." />
+  <meta property="og:description" content="23 copy-ready Observability commands, each with what it does and a caution on the risky ones: check elasticsearch health, list elasticsearch indices, delete elasticsearch index and more." />
   <meta property="og:url" content="https://runbook.yashverma.cloud/observability/" />
   <meta property="og:image" content="https://runbook.yashverma.cloud/og.png" />
   <meta property="og:image:width" content="1200" />
@@ -49,15 +49,15 @@
   <main id="main" class="wrap" tabindex="-1">
     <section class="intro">
       <h1>Observability commands</h1>
-      <p class="standfirst">22 commands from the <a href="../">cloud runbook</a>. Fill in a placeholder once and every command uses it.</p>
+      <p class="standfirst">23 commands from the <a href="../">cloud runbook</a>. Fill in a placeholder once and every command uses it.</p>
     </section>
 
     <div class="search" role="search">
       <label class="visually-hidden" for="q">Search commands</label>
       <svg class="search-icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
-      <input id="q" type="search" placeholder="Search 289 commands" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" />
+      <input id="q" type="search" placeholder="Search 294 commands" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" />
       <div class="search-meta">
-        <p id="count" class="micro" aria-live="polite">22 commands in Observability</p>
+        <p id="count" class="micro" aria-live="polite">23 commands in Observability</p>
         <p class="micro hint"><kbd>/</kbd> to search, <kbd>Esc</kbd> to clear</p>
       </div>
     </div>
@@ -68,42 +68,42 @@
       <nav class="cats" aria-label="Categories">
         <label class="micro cat-select-label" for="cat-select">Category</label>
         <select id="cat-select">
-          <option value="../">All commands (289)</option>
+          <option value="../">All commands (294)</option>
           <option value="../kubernetes/">Kubernetes (29)</option>
           <option value="../helm/">Helm (15)</option>
-          <option value="../karpenter/">Karpenter (13)</option>
+          <option value="../karpenter/">Karpenter (14)</option>
           <option value="../aws/">AWS (25)</option>
           <option value="../gcp/">GCP (25)</option>
-          <option value="../terraform/">Terraform (15)</option>
+          <option value="../terraform/">Terraform (16)</option>
           <option value="../docker/">Docker (15)</option>
-          <option value="../git/">Git (13)</option>
+          <option value="../git/">Git (14)</option>
           <option value="../ci-cd/">CI/CD (17)</option>
-          <option value="../ansible/">Ansible (13)</option>
+          <option value="../ansible/">Ansible (14)</option>
           <option value="../linux/">Linux (26)</option>
           <option value="../networking/">Networking (17)</option>
           <option value="../security/">Security (16)</option>
           <option value="../databases/">Databases (15)</option>
-          <option value="../observability/" selected>Observability (22)</option>
+          <option value="../observability/" selected>Observability (23)</option>
           <option value="../debugging/">Debugging (13)</option>
           <option value="../playbooks/">Playbooks (7)</option>
         </select>
         <ul class="cat-list">
-          <li><a href="../"><span>All commands</span><span class="n">289</span></a></li>
+          <li><a href="../"><span>All commands</span><span class="n">294</span></a></li>
           <li><a href="../kubernetes/"><span>Kubernetes</span><span class="n">29</span></a></li>
           <li><a href="../helm/"><span>Helm</span><span class="n">15</span></a></li>
-          <li><a href="../karpenter/"><span>Karpenter</span><span class="n">13</span></a></li>
+          <li><a href="../karpenter/"><span>Karpenter</span><span class="n">14</span></a></li>
           <li><a href="../aws/"><span>AWS</span><span class="n">25</span></a></li>
           <li><a href="../gcp/"><span>GCP</span><span class="n">25</span></a></li>
-          <li><a href="../terraform/"><span>Terraform</span><span class="n">15</span></a></li>
+          <li><a href="../terraform/"><span>Terraform</span><span class="n">16</span></a></li>
           <li><a href="../docker/"><span>Docker</span><span class="n">15</span></a></li>
-          <li><a href="../git/"><span>Git</span><span class="n">13</span></a></li>
+          <li><a href="../git/"><span>Git</span><span class="n">14</span></a></li>
           <li><a href="../ci-cd/"><span>CI/CD</span><span class="n">17</span></a></li>
-          <li><a href="../ansible/"><span>Ansible</span><span class="n">13</span></a></li>
+          <li><a href="../ansible/"><span>Ansible</span><span class="n">14</span></a></li>
           <li><a href="../linux/"><span>Linux</span><span class="n">26</span></a></li>
           <li><a href="../networking/"><span>Networking</span><span class="n">17</span></a></li>
           <li><a href="../security/"><span>Security</span><span class="n">16</span></a></li>
           <li><a href="../databases/"><span>Databases</span><span class="n">15</span></a></li>
-          <li><a href="../observability/" aria-current="page"><span>Observability</span><span class="n">22</span></a></li>
+          <li><a href="../observability/" aria-current="page"><span>Observability</span><span class="n">23</span></a></li>
           <li><a href="../debugging/"><span>Debugging</span><span class="n">13</span></a></li>
           <li class="group-start"><a href="../playbooks/"><span>Playbooks</span><span class="n">7</span></a></li>
         </ul>
@@ -417,6 +417,20 @@
       <button type="button" class="btn" data-act="link">Copy link<span class="visually-hidden">: Reload the Prometheus configuration</span></button>
       
       <p class="micro tags">prometheus, reload</p>
+    </div>
+    </article>
+    <article class="cmd" id="mon-promtool-test" data-key="c:mon-promtool-test">
+      <h3><a href="#mon-promtool-test">Unit test Prometheus alerting rules</a></h3>
+      <p class="desc">Runs rule tests that feed made-up series through your rules and check which alerts fire, and when.</p>
+      
+      <pre class="code"><code><span class="w">promtool</span> <span class="w">test</span> <span class="w">rules</span> <span class="w">tests.yml</span></code></pre>
+      <p class="note">If one rule group reads another group&#39;s recordings, list the groups under group_eval_order in the test file so they run in that order.</p>
+      
+    <div class="actions">
+      <button type="button" class="btn" data-act="copy">Copy<span class="visually-hidden">: Unit test Prometheus alerting rules</span></button>
+      <button type="button" class="btn" data-act="link">Copy link<span class="visually-hidden">: Unit test Prometheus alerting rules</span></button>
+      
+      <p class="micro tags">prometheus, alerts, testing</p>
     </div>
     </article>
       </div>
